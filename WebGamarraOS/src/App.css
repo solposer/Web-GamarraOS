@@ -1,0 +1,65 @@
+.descripcion{
+  overflow: hidden;
+  width: 100%;
+}
+.track-descripcion{
+  display: flex;
+  gap:170px;
+  width: max-content;
+  animation: girar 20s linear infinite;
+}
+
+.contenedor-principal{
+  display:flex;
+  justify-content: space-between;
+  gap:20px;
+  align-items: center;
+}
+ .boton-inicio-sesion {
+  margin-left: auto;
+  height: 50px;
+  position: relative;
+  padding: 12px 32px;
+  border-radius: 999px;
+  border: 2.4px solid transparent;
+  background:
+    linear-gradient(#fbfbfb, #ffffff) padding-box,
+    linear-gradient(90deg, #a855f7, #3b82f6, #06b6d4) border-box;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+  font-family: Google Sans;
+}
+.boton-inicio-sesion:hover{
+  background: linear-gradient(90deg, #a855f7, #3b82f6, #06b6d4);
+  color:#fbfbfb
+}
+
+.boton-pagina-gamarrinos{
+  height: 50px;
+  background-color: #000000;
+  color: #fbfbfb;
+  border-radius: 999px;
+  padding-left: 20px;
+  padding-right: 20px;
+  font-family: Google Sans;
+}
+.boton-pagina-gamarrinos:hover{
+  color:#06b6d4
+}
+
+.bi-arrow-up-right{
+  color:#06b6d4;
+  font-weight: bold;
+}
+.parte-superior{
+  display:flex;
+  flex-direction: column;
+  gap:20px
+}
+
+@keyframes girar {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
