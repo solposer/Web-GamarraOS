@@ -1,0 +1,132 @@
+
+.contenedor-principal{
+    display: flex;
+}
+
+.a-pagina-principal:visited{
+color:black
+}
+
+.banner-principal{
+    font-size: 40px;
+}
+.banner-secundario{
+   
+    scroll-margin-right: 100px;
+}
+.contenedor-banners{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+flex-direction: column;   /* apila los elementos verticalmente */
+align-items: center;      /* centra horizontalmente */
+text-align: center;
+padding-left: 70px;
+padding-right: 70px;
+}
+.banner-principal span {
+  background: linear-gradient(135deg, #7C3AED, #00C6FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  
+}
+.a-unirme{
+    height: 50px;
+  position: relative;
+  padding: 12px 32px;
+  border-radius: 999px;
+ background: linear-gradient(135deg, #7C3AED, #00C6FF);
+ color:aliceblue;
+ display: flex;                /* Convierte a flexbox */
+  align-items: center;          /* Centra verticalmente */
+  justify-content: center
+}
+.a-unirme:hover{
+    color:rgb(0, 0, 0)
+}
+/* CONTENEDOR PRINCIPAL DE BENEFICIOS */
+.contenedor-beneficios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center; /* Centra las tarjetas en la última fila */
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 0; /* Espaciado superior e inferior */
+}
+
+/* CADA TARJETA DE BENEFICIO */
+.contenedor-beneficio {
+    flex: 1 1 calc(33.333% - 30px); /* 3 columnas en desktop */
+    min-width: 250px; /* Evita que se achiquen demasiado */
+    background: #f8fafc;   /* Fondo suave (opcional, mejora la legibilidad) */
+    border-radius: 24px;    /* Bordes redondeados */
+    padding: 24px;          /* Espaciado interno FUNDAMENTAL */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+/* Pequeño efecto hover (opcional, pero da buena sensación) */
+.contenedor-beneficio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* TÍTULO DE CADA BENEFICIO */
+.titulo-descripcion {
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin-bottom: 12px;   /* Espaciado inferior del título */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* DESCRIPCIÓN / TEXTO */
+.contenedor-beneficio div:not(.titulo-descripcion) {
+    line-height: 1.5;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* ========== MEDIA QUERIES ========== */
+
+/* Tablet (pantallas medianas) */
+@media (max-width: 1024px) {
+    .contenedor-beneficio {
+        flex: 1 1 calc(50% - 30px); /* 2 columnas */
+    }
+    .contenedor-beneficios {
+        gap: 24px;
+    }
+}
+
+/* Móvil (pantallas pequeñas) */
+@media (max-width: 768px) {
+    .contenedor-beneficio {
+        flex: 1 1 100%; /* 1 columna, ocupa todo el ancho */
+    }
+    .contenedor-beneficios {
+        gap: 20px;
+        padding: 16px;
+    }
+    .contenedor-beneficio {
+        padding: 20px;
+    }
+    .titulo-descripcion {
+        font-size: 1.1rem;
+    }
+}
+
+/* Móviles muy pequeños (opcional, extra seguro) */
+@media (max-width: 480px) {
+    .contenedor-beneficios {
+        gap: 16px;
+        padding: 12px;
+    }
+    .contenedor-beneficio {
+        padding: 16px;
+    }
+}

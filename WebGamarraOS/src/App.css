@@ -15,7 +15,7 @@
   gap:20px;
   align-items: center;
 }
- .boton-inicio-sesion {
+ .a-inicio-sesion {
   margin-left: auto;
   height: 50px;
   position: relative;
@@ -30,13 +30,16 @@
   font-weight: 500;
   color: #000000;
   font-family: Google Sans;
+  display: flex;                /* Convierte a flexbox */
+  align-items: center;          /* Centra verticalmente */
+  justify-content: center
 }
-.boton-inicio-sesion:hover{
+.a-inicio-sesion:hover{
   background: linear-gradient(90deg, #a855f7, #3b82f6, #06b6d4);
   color:#fbfbfb
 }
 
-.boton-pagina-gamarrinos{
+.a-pagina-gamarrinos{
   height: 50px;
   background-color: #000000;
   color: #fbfbfb;
@@ -44,8 +47,11 @@
   padding-left: 20px;
   padding-right: 20px;
   font-family: Google Sans;
+  display: flex;                /* Convierte a flexbox */
+  align-items: center;          /* Centra verticalmente */
+  justify-content: center
 }
-.boton-pagina-gamarrinos:hover{
+.a-pagina-gamarrinos:hover{
   color:#06b6d4
 }
 
@@ -62,4 +68,25 @@
 @keyframes girar {
   0%   { transform: translateX(0); }
   100% { transform: translateX(-50%); }
+}
+
+.video-largo {
+  display: none;
+  width: 100%;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .video-ancho { display: none; }
+  .video-largo  { display: block; }
+  .boton-inicio-sesion {font-size: 10px}
+  .boton-pagina-gamarrinos{font-size: 10px;}
+}
+
+@media(max-width:480px){
+  .boton-inicio-sesion {font-size: 8px; height: fit-content;}
+  .boton-pagina-gamarrinos{font-size:8px; height: fit-content;}
+  h1 {font-size: 15px}
+  .track-descripcion{ font-size: 8px; gap:50px}
+
 }
